@@ -1,3 +1,6 @@
+// FERNWARD — Tactics of the Sunken Garden (round 4): a daylight tactics campaign in a mossy
+// sunken garden — six wardens, five groves, soak-and-lightning combos, initiative turns.
+// Entrypoint authored for this entry; the dossier builder below hands game/ + screenshots/ in.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
